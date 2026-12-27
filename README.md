@@ -15,5 +15,4 @@ macOS shows that warning because the app isn't registered with Apple, which need
 
 After this, the app finds new versions here by itself and shows **Update Ready** in its menu.
 It only installs updates signed with the same key as itself.
-The first time, macOS may block it. Then turn on Time Quality under System Settings > Privacy & Security > App Management,
-quit and reopen the app, and install the update again.
+If macOS doesn't let it replace itself, it says why and shows the new version in a folder, ready to be dragged onto Applications.
