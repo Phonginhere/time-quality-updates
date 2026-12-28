@@ -1,6 +1,6 @@
 # Time Quality for Mac
 
-A menu bar app that records which apps and websites you use, and shows today's time and a quality score.
+A menu bar app that records which apps and websites you use, and shows today's time and a quality score. It can also compare your planned blocks from the calendar with what you did.
 It needs macOS 15 or later. macOS 26 with Apple Intelligence gives the best automatic ratings.
 
 ## Install
