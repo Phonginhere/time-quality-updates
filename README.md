@@ -16,3 +16,7 @@ macOS shows that warning because the app isn't registered with Apple, which need
 After this, the app finds new versions here by itself and shows **Update Ready** in its menu.
 It only installs updates signed with the same key as itself.
 If macOS doesn't let it replace itself, it says why and shows the new version in a folder, ready to be dragged onto Applications.
+
+The app comes with a list of distracting websites, put together from [UT1 Blacklists](https://dsi.ut-capitole.fr/blacklists/index_en.php) and the
+[Chrome UX Report](https://github.com/zakird/crux-top-lists), both CC BY-SA 4.0, and [domain-list-community](https://github.com/v2fly/domain-list-community), MIT License,
+with changes. The list is available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
