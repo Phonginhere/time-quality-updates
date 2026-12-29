@@ -3,8 +3,11 @@
 A menu bar app that records which apps and websites you use, and shows today's time and a quality score. It can also compare your planned blocks from the calendar with what you did.
 It needs macOS 15 or later. macOS 26 with Apple Intelligence gives the best automatic ratings.
 
-During a planned block, it closes what doesn't belong to it. On a Mac with an Apple chip, an AI helps with that: [Gemma 4](https://ai.google.dev/gemma) by Google
-is downloaded once (3.1 GB) and runs on that Mac with [llama.cpp](https://github.com/ggml-org/llama.cpp). It never sends anywhere what you open or search.
+During a planned block, it closes what doesn't belong to it. From 11 PM to 6 AM, it closes everything that is unproductive, although nothing is planned.
+What can matter at night stays open, such as messages and anything about health and safety.
+
+On a Mac with an Apple chip, an AI helps with that: [Gemma 4](https://ai.google.dev/gemma) by Google is downloaded once (3.1 GB)
+and runs on that Mac with [llama.cpp](https://github.com/ggml-org/llama.cpp). It never sends anywhere what you open or search.
 
 ## Install
 
