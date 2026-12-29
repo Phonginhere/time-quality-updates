@@ -13,7 +13,8 @@ It needs macOS 15 or later. macOS 26 with Apple Intelligence gives the best auto
 
 macOS shows that warning because the app isn't registered with Apple, which needs a paid developer account.
 
-After this, the app finds new versions here by itself and shows **Update Ready** in its menu.
+After this, the app finds new versions here and installs them by itself, once nothing is planned and none of its windows is open.
+To have one sooner, click **Update Ready** in its menu.
 It only installs updates signed with the same key as itself.
 If macOS doesn't let it replace itself, it says why and shows the new version in a folder, ready to be dragged onto Applications.
 
