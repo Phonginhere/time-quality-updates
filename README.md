@@ -3,6 +3,9 @@
 A menu bar app that records which apps and websites you use, and shows today's time and a quality score. It can also compare your planned blocks from the calendar with what you did.
 It needs macOS 15 or later. macOS 26 with Apple Intelligence gives the best automatic ratings.
 
+During a planned block, it closes what doesn't belong to it. On a Mac with an Apple chip, an AI helps with that: [Gemma 4](https://ai.google.dev/gemma) by Google
+is downloaded once (3.1 GB) and runs on that Mac with [llama.cpp](https://github.com/ggml-org/llama.cpp), so what you open and search isn't sent anywhere.
+
 ## Install
 
 1. [Download Time-Quality.dmg](https://github.com/Phonginhere/time-quality-updates/raw/main/Time-Quality.dmg) and open it.
