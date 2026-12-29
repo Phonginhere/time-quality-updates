@@ -5,6 +5,7 @@ It needs macOS 15 or later. macOS 26 with Apple Intelligence gives the best auto
 
 During a planned block, it closes what doesn't belong to it. From 11 PM to 6 AM, it closes everything that is unproductive, although nothing is planned.
 What can matter at night stays open, such as messages and anything about health and safety.
+Pages and apps are checked in the background, so nothing covers them meanwhile.
 
 On a Mac with an Apple chip, an AI helps with that: [Gemma 4](https://ai.google.dev/gemma) by Google is downloaded once (3.1 GB)
 and runs on that Mac with [llama.cpp](https://github.com/ggml-org/llama.cpp). It never sends anywhere what you open or search.
