@@ -4,7 +4,7 @@ A menu bar app that records which apps and websites you use, and shows today's t
 It needs macOS 15 or later. macOS 26 with Apple Intelligence gives the best automatic ratings.
 
 During a planned block, it closes what doesn't belong to it. On a Mac with an Apple chip, an AI helps with that: [Gemma 4](https://ai.google.dev/gemma) by Google
-is downloaded once (3.1 GB) and runs on that Mac with [llama.cpp](https://github.com/ggml-org/llama.cpp), so what you open and search isn't sent anywhere.
+is downloaded once (3.1 GB) and runs on that Mac with [llama.cpp](https://github.com/ggml-org/llama.cpp). It never sends anywhere what you open or search.
 
 ## Install
 
