@@ -3,7 +3,9 @@
 A menu bar app that records which apps and websites you use, and shows today's time and a quality score. It can also compare your planned blocks from the calendar with what you did.
 It needs macOS 15 or later. macOS 26 with Apple Intelligence gives the best automatic ratings.
 
-During a planned block, it closes what doesn't belong to it. From 11 PM to 6 AM, it closes everything that is unproductive, although nothing is planned.
+During a planned block, it closes what doesn't belong to it, unless the work that you are doing needs it. It sees by itself what that is.
+What belongs to a block can be described in your own words, from its menu or on its Plan page.
+From 11 PM to 6 AM, it closes everything that is unproductive, although nothing is planned.
 What can matter at night stays open, such as messages and anything about health and safety.
 Pages and apps are checked in the background, so nothing covers them meanwhile.
 
